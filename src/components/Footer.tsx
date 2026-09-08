@@ -32,10 +32,20 @@ export default function Footer() {
               <p className="text-[#1999f0] font-bold mt-0.5 text-[8px] md:text-sm">215-752-3409</p>
             </div>
 
-            {/* Have Questions */}
+            {/* Regulatory */}
             <div className="text-left whitespace-nowrap">
-              <h4 className="font-bold text-[#191919] mb-0.5 md:mb-1 text-[8px] md:text-sm">Questions?</h4>
-              <p className="text-[#1999f0] font-bold text-[8px] md:text-sm">info@focusedongrowth.com</p>
+              <p className="not-italic text-[#191919]/70 text-[7px] md:text-sm leading-tight">
+                PFS Investments Inc. Registered Representative:<br />
+                David Schimpf{" "}
+                <a
+                  href="https://brokercheck.finra.org/individual/summary/5107427"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[#1999f0] font-bold hover:underline"
+                >
+                  FINRA's BrokerCheck
+                </a>
+              </p>
             </div>
           </div>
         </div>
