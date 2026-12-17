@@ -157,7 +157,8 @@ export default function Advisors({ onOpenContact }: { onOpenContact: (advisor?: 
         "With over 20 years in financial services, Val specializes in helping businesses and families build customized strategies aligned with their individual goals, whether creating financial freedom now, planning for retirement, or establishing a lasting legacy for loved ones. Her approach is rooted in listening first and always acting in the client's best interest — guiding each person through education and tailored financial solutions that truly fit their life."
       ],
       image: "/images/advisor-val-ozer.png",
-      laptopImage: "/images/advisor-val-ozer-laptop.png"
+      laptopImage: "/images/advisor-val-ozer-laptop.png",
+      isReversed: true
     }
   ];
 
