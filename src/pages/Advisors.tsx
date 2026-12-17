@@ -150,16 +150,6 @@ export default function Advisors({ onOpenContact }: { onOpenContact: (advisor?: 
       isReversed: true
     },
     {
-      name: "Rochelle Beck",
-      title: "Investment Advisor Representative",
-      bio: [
-        "Rochelle Beck is an investment advisor based in Sullivan County, NY, licensed in New York, Pennsylvania, New Jersey, and California. Holding Series 6, 63, and 65 registrations along with life and annuity licenses, she helps young families, new investors, retirees, and small business owners build practical financial plans focused on long-term stability and growth.",
-        "As a farmer, Rochelle brings a unique understanding of protecting family land, planning ahead, and preserving generational wealth. She focuses on clear, educational guidance—helping clients understand the importance of starting early, using TERM life insurance to protect what they’re building, investing through tools like Roth IRAs, and helping small businesses establish retirement plans that benefit both the company and its employees."
-      ],
-      image: "/images/advisor-rochelle-beck.png",
-      laptopImage: "/images/advisor-rochelle-beck-laptop.png"
-    },
-    {
       name: "Val Ozer",
       title: "Regional Manager / Financial Advisor",
       bio: [
@@ -167,8 +157,7 @@ export default function Advisors({ onOpenContact }: { onOpenContact: (advisor?: 
         "With over 20 years in financial services, Val specializes in helping businesses and families build customized strategies aligned with their individual goals, whether creating financial freedom now, planning for retirement, or establishing a lasting legacy for loved ones. Her approach is rooted in listening first and always acting in the client's best interest — guiding each person through education and tailored financial solutions that truly fit their life."
       ],
       image: "/images/advisor-val-ozer.png",
-      laptopImage: "/images/advisor-val-ozer-laptop.png",
-      isReversed: true
+      laptopImage: "/images/advisor-val-ozer-laptop.png"
     }
   ];
 
